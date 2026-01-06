@@ -1,0 +1,26 @@
+{
+    "table": {
+        "title": "FOLDING DINNIG TABLE",
+        "subtitle": "ALL THE WAY YOU WANT",
+        "price": 199,
+        "description": "This modern folding dining table can meet your different needs. Keeping the leaves of the table fully extended, it becomes a spacious dining table that can accommodate up to six guests."
+    },
+    "sofa": {
+        "title": "WOODEN TEAKED SOFA",
+        "subtitle": "WITH YOUR FAMILY TIME",
+        "price": 299,
+        "description": "Made from the traditional use of teak wood. The base and backrest box cushions are firmly padded. Leather covers offer a smooth texture and are easy to maintain."
+    },
+    "bed": {
+        "title": "MODERN DOUBLE BED",
+        "subtitle": "GOOD SLEEP WITH GOOD SPACE",
+        "price": 399,
+        "description": "Queen Size with its plush look compliments any existing décor and durable, anti-fade fabric that will keep it looking new for years to come! With soft cushioning and designed to be safe for kids."
+    },
+    "cabin": {
+        "title": "PIERCES MANGO CABIN",
+        "subtitle": "MAKE SOMTHING GOOD STORE",
+        "price": 499,
+        "description": "Crafted from high-quality mango wood, this cabinet not only provides a stylish platform for your entertainment system but also offers ample storage space."
+    }
+}
